@@ -173,3 +173,4 @@ Sau khi áp dụng 3 cơ chế trên (chế độ mặc định của `HocPhiApp
 Sau khi sửa (chế độ mặc định của `HocPhiApp`), gửi lại đúng thông báo cũ (`--resend MSG-DUP-002`) thì Học phí phát hiện `[TRÙNG LẶP - BỎ QUA]` và tổng tiền giữ nguyên chính xác `1,500,000 VND`.
 
 ![Bằng chứng Câu 5](evidence/q5_duplicate_message.png)
+# PubSub-Demo
